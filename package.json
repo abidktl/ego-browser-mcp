@@ -1,0 +1,21 @@
+{
+  "name": "ego-browser-mcp",
+  "version": "1.0.0",
+  "description": "Local MCP server for Citrolabs Ego Lite browser to fast-check accounts, profiles, search, and automate sessions",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "ego-browser-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.5",
+    "typescript": "^5.7.3"
+  }
+}
